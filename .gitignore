@@ -1,0 +1,20 @@
+# Restricted research data and outputs (not for GitHub)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.rda
+*.sav
+*.dta
+*.log
+.Rhistory
+.Rproj.user/
+.Ruserdata
+restricted/
+results/
+
+# Default noninteractive R graphics output
+Rplots.pdf
+Rplots*.pdf
